@@ -4,10 +4,10 @@ const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
 "flutter.js": "888483df48293866f9f41d3d9274a779",
-"flutter_bootstrap.js": "1311dda4088b501decc9d1d0e3aee590",
+"flutter_bootstrap.js": "8f51fd52115bfb5878f24538fb787e5d",
 "index.html": "e669acff303381d77831a2534bbe57fd",
 "/": "e669acff303381d77831a2534bbe57fd",
-"main.dart.js": "21c761df256d9223df999f48c7724a23",
+"main.dart.js": "6b9b1d80782206842ae0a95fbe6a0687",
 "version.json": "594c8331e4949c1c59bb8132a5c25c2f",
 "assets/assets/diabetes_model.tflite": "e24bdb1abab529ea47cbe59f31880fe4",
 "assets/assets/heart_model.tflite": "aabcea7f982c2cd3311998168141a365",
